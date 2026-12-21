@@ -1,8 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /privacy
-Disallow: /terms
-Disallow: /disclaimer
-Disallow: /methodology
 
 Sitemap: https://solar-review-nigeria.vercel.app/sitemap.xml
