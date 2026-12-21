@@ -1,118 +1,27 @@
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { ShieldCheck, Users, Eye, Heart } from 'lucide-react';
+import { ShieldCheck, Eye, BookOpen, Building2 } from 'lucide-react';
+import { getCanonicalUrl } from '../lib/config';
 
 export default function AboutPage() {
   return (
     <div>
       <Helmet>
-        <title>About Us — SolarNaija Reviews</title>
-        <meta name="description" content="Learn about SolarNaija's review methodology, team, and commitment to honest solar equipment reviews for Nigerian homes and businesses." />
+        <title>About SolarNaija — Independent Solar Research</title>
+        <meta name="description" content="Learn about SolarNaija, an independent solar equipment research and product discovery platform owned by Vector Codes." />
+        <link rel="canonical" href={getCanonicalUrl('/about')} />
       </Helmet>
-
-      <div className="bg-white border-b border-gray-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3">
-          <nav className="flex items-center gap-2 text-sm text-gray-500">
-            <Link to="/" className="hover:text-solar-600">Home</Link>
-            <span>/</span>
-            <span className="text-gray-900 font-medium">About Us</span>
-          </nav>
+      <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6">
+        <p className="text-xs font-bold uppercase tracking-[0.18em] text-solar-600">About us</p>
+        <h1 className="mt-3 text-3xl font-bold text-gray-900 sm:text-4xl">Helping people make better solar decisions.</h1>
+        <p className="mt-5 text-lg leading-8 text-gray-600">SolarNaija is an independent solar equipment research and product discovery platform focused on helping homes and businesses understand the options available before they buy.</p>
+        <div className="mt-10 space-y-8">
+          <section><h2 className="flex items-center gap-2 text-xl font-bold text-gray-900"><Eye className="h-5 w-5 text-solar-600" /> Our purpose</h2><p className="mt-3 leading-7 text-gray-700">Solar equipment decisions involve technical specifications, installation requirements, warranty conditions and changing prices. We aim to make that information easier to understand, compare and verify.</p></section>
+          <section><h2 className="flex items-center gap-2 text-xl font-bold text-gray-900"><BookOpen className="h-5 w-5 text-solar-600" /> How we work</h2><p className="mt-3 leading-7 text-gray-700">Our editorial approach prioritises published manufacturer documentation, clearly attributed sources and transparent limitations. We will distinguish specification-based research from independent physical testing. We will not claim to have tested a product unless we have actually tested it.</p><Link to="/methodology" className="mt-3 inline-flex text-sm font-semibold text-solar-600 hover:underline">Read our methodology</Link></section>
+          <section><h2 className="flex items-center gap-2 text-xl font-bold text-gray-900"><Building2 className="h-5 w-5 text-solar-600" /> Ownership and independence</h2><p className="mt-3 leading-7 text-gray-700">SolarNaija is owned by Vector Codes and operates as a separate public-facing brand. Where affiliate partnerships are active, qualifying links will be clearly disclosed. Commercial relationships will not be presented as independent product testing or endorsement.</p></section>
+          <section><h2 className="flex items-center gap-2 text-xl font-bold text-gray-900"><ShieldCheck className="h-5 w-5 text-solar-600" /> Our commitment</h2><p className="mt-3 leading-7 text-gray-700">We are rebuilding the catalogue and editorial library. Until information has been reviewed, we prefer an empty listing to a misleading price, rating, stock claim or merchant link.</p></section>
         </div>
-      </div>
-
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12">
-        <h1 className="text-3xl font-bold text-gray-900">About SolarNaija Reviews</h1>
-        <p className="text-lg text-gray-600 mt-3">Helping Nigerians make smart solar energy decisions</p>
-
-        <div className="mt-10 space-y-10">
-          {/* Mission */}
-          <section>
-            <h2 className="text-xl font-bold text-gray-900 flex items-center gap-2">
-              <Eye className="w-5 h-5 text-solar-500" />
-              Our Mission
-            </h2>
-            <p className="text-gray-700 mt-3 leading-relaxed">
-              We started SolarNaija because too many Nigerians struggle to find reliable information about solar equipment. With so many products, brands, and price points — and with prices that fluctuate constantly due to forex rates — buyers need clear, honest guidance to make the right investment.
-            </p>
-            <p className="text-gray-700 mt-3 leading-relaxed">
-              Our goal is to be the most trusted source of solar equipment information for Nigerian homes and businesses. We synthesize published specifications, verified buyer feedback, and installer expertise to help you make informed decisions.
-            </p>
-          </section>
-
-          {/* Who We Are */}
-          <section>
-            <h2 className="text-xl font-bold text-gray-900 flex items-center gap-2">
-              <Users className="w-5 h-5 text-solar-500" />
-              Who We Are
-            </h2>
-            <p className="text-gray-700 mt-3 leading-relaxed">
-              SolarNaija is run by a small team with backgrounds in solar energy, electrical engineering, and technology research based in Nigeria. We research and analyze solar equipment to help Nigerian buyers navigate a complex and rapidly-changing market.
-            </p>
-            <p className="text-gray-700 mt-3 leading-relaxed">
-              We are NOT a solar installation company. We don't sell equipment. This means our analysis is independent — we have no incentive to push any particular brand or product. Our revenue comes from affiliate commissions and advertising, which is fully disclosed.
-            </p>
-          </section>
-
-          {/* Review Methodology */}
-          <section>
-            <h2 className="text-xl font-bold text-gray-900 flex items-center gap-2">
-              <ShieldCheck className="w-5 h-5 text-solar-500" />
-              Our Review Methodology
-            </h2>
-            <p className="text-gray-600 text-sm mt-2 italic">Full details available on our <Link to="/methodology" className="text-solar-600 hover:underline">Methodology page</Link>.</p>
-            <div className="mt-4 space-y-3">
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 bg-solar-100 text-solar-700 rounded-full flex items-center justify-center text-xs font-bold shrink-0">1</span>
-                <p className="text-gray-700"><strong>Specification analysis:</strong> We study published manufacturer specifications, user manuals, and technical documentation for every product we review.</p>
-              </div>
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 bg-solar-100 text-solar-700 rounded-full flex items-center justify-center text-xs font-bold shrink-0">2</span>
-                <p className="text-gray-700"><strong>Buyer feedback synthesis:</strong> We analyze verified reviews and ratings from Nigerian e-commerce platforms (Jumia, Konga) and solar community forums.</p>
-              </div>
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 bg-solar-100 text-solar-700 rounded-full flex items-center justify-center text-xs font-bold shrink-0">3</span>
-                <p className="text-gray-700"><strong>Installer consultation:</strong> We consult with qualified solar installers operating in Nigeria for practical insights on product performance and reliability.</p>
-              </div>
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 bg-solar-100 text-solar-700 rounded-full flex items-center justify-center text-xs font-bold shrink-0">4</span>
-                <p className="text-gray-700"><strong>Nigerian context:</strong> We evaluate products specifically for Nigerian conditions — voltage fluctuations, high temperatures, dusty environments, and typical load profiles.</p>
-              </div>
-              <div className="flex items-start gap-3">
-                <span className="w-6 h-6 bg-solar-100 text-solar-700 rounded-full flex items-center justify-center text-xs font-bold shrink-0">5</span>
-                <p className="text-gray-700"><strong>Regular updates:</strong> We update reviews with current prices and availability. If new information becomes available, we update our analysis.</p>
-              </div>
-            </div>
-          </section>
-
-          {/* Affiliate Disclosure */}
-          <section className="p-6 bg-amber-50 border border-amber-200 rounded-xl">
-            <h2 className="text-xl font-bold text-amber-900 flex items-center gap-2">
-              <Heart className="w-5 h-5" />
-              Affiliate Disclosure
-            </h2>
-            <p className="text-amber-900 mt-3 leading-relaxed">
-              SolarNaija participates in affiliate programs with Jumia, Konga, and select solar equipment dealers. When you click on links to buy products and make a purchase, we may earn a small commission at no extra cost to you.
-            </p>
-            <p className="text-amber-900 mt-3 leading-relaxed">
-              <strong>This does NOT affect our ratings or recommendations.</strong> We give the same honest reviews whether or not we earn a commission. Our reputation depends on trust — we would never compromise that for a few Naira in commissions.
-            </p>
-            <p className="text-amber-900 mt-3 leading-relaxed">
-              If we receive review units from manufacturers in the future, this will always be clearly disclosed in each review.
-            </p>
-          </section>
-
-          {/* Contact CTA */}
-          <section className="text-center p-8 bg-gradient-to-br from-trust-700 to-trust-800 rounded-xl">
-            <h2 className="text-xl font-bold text-white">Have Questions?</h2>
-            <p className="text-gray-300 mt-2">We're happy to help you choose the right solar setup for your needs</p>
-            <Link
-              to="/contact"
-              className="inline-flex items-center gap-2 mt-4 px-6 py-3 bg-solar-500 hover:bg-solar-600 text-white font-semibold rounded-lg transition-colors"
-            >
-              Contact Us
-            </Link>
-          </section>
-        </div>
+        <div className="mt-10 rounded-xl border border-gray-200 bg-gray-50 p-6"><p className="text-sm text-gray-700">Have a correction, partnership enquiry or suggestion?</p><Link to="/contact" className="mt-3 inline-flex text-sm font-semibold text-solar-600 hover:underline">Contact SolarNaija</Link></div>
       </div>
     </div>
   );
