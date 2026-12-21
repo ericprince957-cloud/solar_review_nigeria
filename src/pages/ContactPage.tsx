@@ -25,7 +25,7 @@ export default function ContactPage() {
     // Check if Web3Forms is configured
     const web3FormsKey = import.meta.env.VITE_WEB3FORMS_KEY;
     if (!web3FormsKey || web3FormsKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
-      setError('Contact form is not configured yet. Please email us directly at hello@solarnaija.com');
+      setError('Contact form is not configured yet. Please email us directly at hello@vectorcodes.com.ng');
       return;
     }
     
@@ -91,16 +91,16 @@ export default function ContactPage() {
       } else {
         // API returned an error
         const errorMessage = responseData.message || 'Failed to send message';
-        setError(`${errorMessage}. Please try again or email us at hello@solarnaija.com`);
+        setError(`${errorMessage}. Please try again or email us at hello@vectorcodes.com.ng`);
       }
     } catch (err) {
       // Network or unexpected error
       const errorMessage = err instanceof Error ? err.message : 'Unknown error';
       
       if (errorMessage.includes('Failed to fetch') || errorMessage.includes('NetworkError')) {
-        setError('Network error. Please check your connection and try again, or email us at hello@solarnaija.com');
+        setError('Network error. Please check your connection and try again, or email us at hello@vectorcodes.com.ng');
       } else {
-        setError(`Error: ${errorMessage}. Please try again or email us at hello@solarnaija.com`);
+        setError(`Error: ${errorMessage}. Please try again or email us at hello@vectorcodes.com.ng`);
       }
     } finally {
       setSubmitting(false);
@@ -318,7 +318,7 @@ export default function ContactPage() {
                 <Mail className="w-4 h-4 text-solar-500" />
                 Email Us Directly
               </h3>
-              <p className="text-sm text-gray-600 mt-2">hello@solarnaija.com</p>
+              <p className="text-sm text-gray-600 mt-2">hello@vectorcodes.com.ng</p>
               <p className="text-xs text-gray-500 mt-1">We respond within 24-48 hours</p>
             </div>
 

@@ -38,3 +38,19 @@ body {
     box-sizing: border-box;
   }
 }
+
+/* SolarNaija theme tokens and accessible dark mode. */
+:root { color-scheme: light; }
+html[data-theme="dark"] { color-scheme: dark; background: #0b1220; }
+html[data-theme="dark"] body { background: #0b1220; color: #e5edf7; }
+html[data-theme="dark"] .bg-white { background-color: #111c2d !important; }
+html[data-theme="dark"] .bg-gray-50 { background-color: #0b1220 !important; }
+html[data-theme="dark"] .bg-gray-100 { background-color: #162337 !important; }
+html[data-theme="dark"] .bg-gray-200 { background-color: #24354b !important; }
+html[data-theme="dark"] .text-gray-900, html[data-theme="dark"] .text-trust-700 { color: #f1f5f9 !important; }
+html[data-theme="dark"] .text-gray-800 { color: #e2e8f0 !important; }
+html[data-theme="dark"] .text-gray-700, html[data-theme="dark"] .text-gray-600 { color: #c1ccda !important; }
+html[data-theme="dark"] .text-gray-500, html[data-theme="dark"] .text-gray-400 { color: #91a1b6 !important; }
+html[data-theme="dark"] .border-gray-100, html[data-theme="dark"] .border-gray-200, html[data-theme="dark"] .border-gray-300 { border-color: #2a3a50 !important; }
+html[data-theme="dark"] input, html[data-theme="dark"] textarea, html[data-theme="dark"] select { background-color: #111c2d; color: #e5edf7; border-color: #35465d; }
+html[data-theme="dark"] .shadow-sm, html[data-theme="dark"] .shadow-md { --tw-shadow-color: rgb(0 0 0 / 0.25); }
