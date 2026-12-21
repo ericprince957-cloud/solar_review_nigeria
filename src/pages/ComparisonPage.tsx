@@ -63,6 +63,18 @@ export default function ComparisonPage() {
     };
   }, [showAddModal]);
 
+  if (products.length === 0) {
+    return (
+      <div className="mx-auto max-w-3xl px-4 py-20 text-center">
+        <Helmet><title>Compare Solar Products — {SITE_CONFIG.name}</title><meta name="robots" content="noindex,follow" /><link rel="canonical" href={getCanonicalUrl('/compare')} /></Helmet>
+        <ArrowLeftRight className="mx-auto h-10 w-10 text-solar-500" />
+        <h1 className="mt-4 text-2xl font-bold text-gray-900">Product comparison is being prepared</h1>
+        <p className="mt-2 text-sm text-gray-600">We removed the old sample catalogue. Comparison will be available when verified products are published.</p>
+        <Link to="/" className="mt-5 inline-flex text-sm font-semibold text-solar-600 hover:underline">Back to SolarNaija</Link>
+      </div>
+    );
+  }
+
   return (
     <div>
       <Helmet>
