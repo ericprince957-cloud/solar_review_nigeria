@@ -1,6 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Search, Menu, X, Sun, ChevronDown } from 'lucide-react';
+import { Search, Menu, X, Sun, Moon, ChevronDown } from 'lucide-react';
 import { products, categories } from '../data/products';
 import { searchProducts } from '../lib/search';
 import { formatNGN } from '../lib/format';
@@ -14,6 +14,21 @@ export default function Header() {
   const searchInputRef = useRef<HTMLInputElement>(null);
   const moreMenuRef = useRef<HTMLDivElement>(null);
   const [moreMenuOpen, setMoreMenuOpen] = useState(false);
+  const [theme, setTheme] = useState<'light' | 'dark'>('light');
+
+  useEffect(() => {
+    const saved = localStorage.getItem('solarnaija-theme');
+    const next = saved === 'dark' ? 'dark' : 'light';
+    setTheme(next);
+    document.documentElement.dataset.theme = next;
+  }, []);
+
+  const toggleTheme = () => {
+    const next = theme === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem('solarnaija-theme', next);
+  };
 
   const filteredProducts = searchQuery.length > 1
     ? searchProducts(products, searchQuery).slice(0, 5)
@@ -184,6 +199,9 @@ export default function Header() {
 
           {/* Search + Mobile menu */}
           <div className="flex items-center gap-2">
+            <button type="button" onClick={toggleTheme} className="p-2 rounded-lg text-gray-600 hover:text-solar-600 hover:bg-solar-50 transition-colors" aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'} title={theme === 'dark' ? 'Light mode' : 'Dark mode'}>
+              {theme === 'dark' ? <Sun className="w-5 h-5" /> : <Moon className="w-5 h-5" />}
+            </button>
             {/* Search */}
             <div className="relative">
               {searchOpen ? (
