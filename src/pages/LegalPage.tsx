@@ -18,7 +18,7 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
           <li><strong>Contact information:</strong> Name, email address, and message content when you use our contact form (submitted via Web3Forms when configured)</li>
           <li><strong>Cookies:</strong> Small data files stored on your device for essential site functionality and cookie consent preferences (see Cookie section below)</li>
         </ul>
-        <p className="text-sm text-gray-500 mt-2"><em>Note: Newsletter subscription and analytics tracking are not currently active. If enabled in the future, this policy will be updated accordingly.</em></p>
+        <p className="text-sm text-gray-500 mt-2"><em>Google Analytics is activated only after a visitor accepts analytics cookies. Newsletter subscriptions are not enabled at this time.</em></p>
 
         <h2 className="text-xl font-bold text-gray-900">3. How We Use Your Information</h2>
         <ul className="list-disc pl-6 space-y-1">
@@ -156,7 +156,7 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
         <p>SolarNaija is funded through:</p>
         <ul className="list-disc pl-6 space-y-1">
           <li>Affiliate commissions from product links</li>
-          <li>Display advertising (Google AdSense or similar)</li>
+          
           <li>Sponsored content (clearly labeled when applicable)</li>
         </ul>
         <p>This revenue allows us to maintain the site, conduct research, and provide free information to Nigerian solar buyers.</p>
@@ -171,51 +171,19 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
     content: (
       <div className="space-y-6 text-gray-700 leading-relaxed">
         <p><strong>Last updated:</strong> December 21, 2026</p>
-
-        <div className="p-4 bg-blue-50 border border-blue-200 rounded-lg">
-          <p className="font-semibold text-blue-800">Transparency matters. Here's exactly how we produce our reviews and what they are (and aren't) based on.</p>
+        <div className="rounded-lg border border-blue-200 bg-blue-50 p-4">
+          <p className="font-semibold text-blue-800">Our catalogue is being rebuilt. No product is currently published as reviewed or tested.</p>
         </div>
-
-        <h2 className="text-xl font-bold text-gray-900">Current Methodology: Specs-Based Analysis</h2>
-        <p>Our current reviews are based on the following sources:</p>
-        <ul className="list-disc pl-6 space-y-1">
-          <li><strong>Published manufacturer specifications:</strong> Official spec sheets, user manuals, and product documentation</li>
-          <li><strong>Verified buyer feedback:</strong> Reviews and ratings from Nigerian e-commerce platforms (Jumia, Konga) and solar forums</li>
-          <li><strong>Installer consultations:</strong> Input from qualified solar installers operating in Nigeria</li>
-          <li><strong>Technical analysis:</strong> Comparison of specifications against stated use cases and Nigerian operating conditions</li>
-        </ul>
-
-        <h2 className="text-xl font-bold text-gray-900">What Our Reviews Are NOT (Currently)</h2>
-        <p>We want to be transparent: our current reviews are <strong>not</strong> based on hands-on physical testing of every product. We do not currently have a testing lab or long-term installation test sites. If and when we conduct physical testing, we will clearly label those reviews as "Hands-on Tested" and explain the testing methodology.</p>
-
-        <h2 className="text-xl font-bold text-gray-900">How We Rate Products</h2>
-        <p>Our ratings (out of 5 stars) are based on:</p>
-        <ul className="list-disc pl-6 space-y-1">
-          <li><strong>Performance (specifications vs. use case):</strong> Does the product's rated capacity match common Nigerian use cases?</li>
-          <li><strong>Durability (build quality & warranty):</strong> Build quality indicators, warranty terms, brand reputation</li>
-          <li><strong>Value for Money:</strong> Price relative to specifications and alternatives</li>
-          <li><strong>Ease of Installation:</strong> Complexity of setup based on specifications and user reports</li>
-          <li><strong>Battery Life (where applicable):</strong> Cycle life ratings, warranty period, maintenance requirements</li>
-        </ul>
-
-        <h2 className="text-xl font-bold text-gray-900">Price Verification</h2>
-        <p>We check prices from multiple Nigerian retailers and update them regularly. However, prices in Nigeria change frequently due to forex fluctuations. All prices shown should be treated as approximate — always verify at the point of purchase.</p>
-
-        <h2 className="text-xl font-bold text-gray-900">Limitations</h2>
-        <p>Our analysis has limitations:</p>
-        <ul className="list-disc pl-6 space-y-1">
-          <li>We cannot verify long-term reliability without extended physical testing</li>
-          <li>Manufacturer specifications may not reflect real-world performance in all conditions</li>
-          <li>Buyer feedback may be biased (people with problems are more likely to leave reviews)</li>
-          <li>Product quality can vary between batches</li>
-        </ul>
-
-        <h2 className="text-xl font-bold text-gray-900">Our Goal</h2>
-        <p>We aim to transition to hands-on testing of key products as resources allow. When we do, those reviews will be clearly marked with our "Hands-on Tested" badge and will include specific testing details (duration, conditions, measurements).</p>
-        <p>In the meantime, our specs-based analysis provides valuable guidance for Nigerian solar buyers by synthesizing available information and applying it to real Nigerian use cases.</p>
-
+        <h2 className="text-xl font-bold text-gray-900">Evidence standards</h2>
+        <p>When products are published, we will identify the sources used for each assessment. These may include official manufacturer specifications, product manuals, warranty documentation and clearly attributed third-party buyer feedback. We will not claim to have consulted installers or verified customer feedback unless that work has actually been completed and can be documented.</p>
+        <h2 className="text-xl font-bold text-gray-900">Ratings and physical testing</h2>
+        <p>We will distinguish editorial assessments from customer ratings. Aggregate customer ratings will only appear when a real source and count can be identified. We will never invent star ratings, review counts or hands-on testing claims. A product will be labelled physically tested only after an actual documented test.</p>
+        <h2 className="text-xl font-bold text-gray-900">Prices and availability</h2>
+        <p>Prices and stock status change frequently. Where a merchant provides reliable data and its terms permit display, we will show the market, currency, source and last-checked time. If information cannot be verified, it will be labelled unavailable rather than guessed. Always confirm the final price, warranty and stock with the seller before purchase.</p>
+        <h2 className="text-xl font-bold text-gray-900">Affiliate relationships</h2>
+        <p>Where affiliate links are active, we will identify them clearly. A commission may be earned if a visitor purchases through an approved tracking link. Affiliate relationships will not be presented as independent testing or proof of product quality.</p>
         <h2 className="text-xl font-bold text-gray-900">Corrections</h2>
-        <p>If you spot an error in any of our reviews — wrong specifications, outdated prices, or incorrect information — please <Link to="/contact" className="text-solar-600 hover:underline">contact us</Link> and we'll correct it promptly.</p>
+        <p>If you identify inaccurate information, please <Link to="/contact" className="text-solar-600 hover:underline">contact us</Link>. We will review the source and correct or remove information when appropriate.</p>
       </div>
     ),
   },
