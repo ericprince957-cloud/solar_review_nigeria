@@ -99,6 +99,7 @@ export default function CategoryPage() {
       <Helmet>
         <title>Best {category.name} for Nigerian Homes — Reviews & Prices | {SITE_CONFIG.name}</title>
         <meta name="description" content={`${category.description}. Compare ${categoryProducts.length} products with ratings, prices, and honest analysis.`} />
+        <meta name="robots" content={categoryProducts.length > 0 ? "index,follow" : "noindex,follow"} />
         <link rel="canonical" href={getCanonicalUrl(`/category/${categoryId}`)} />
       </Helmet>
 
