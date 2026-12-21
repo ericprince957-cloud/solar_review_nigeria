@@ -210,7 +210,7 @@ export default function LegalPage() {
       <Helmet>
         <title>{`${page.title} — ${SITE_CONFIG.name}`}</title>
         <meta name="description" content={`${page.title} for ${SITE_CONFIG.name} solar equipment review website.`} />
-        <meta name="robots" content="noindex" />
+        <meta name="robots" content={pageId === "methodology" ? "index,follow" : "noindex,follow"} />
         <link rel="canonical" href={getCanonicalUrl(location.pathname)} />
       </Helmet>
 
