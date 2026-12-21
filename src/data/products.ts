@@ -94,8 +94,11 @@ export const categories = [
   },
 ];
 
-export type BrandRecord = { id: string; name: string; description: string; productCount: number };\nexport const brands: BrandRecord[] = [];
+export type BrandRecord = { id: string; name: string; description: string; productCount: number };
+export const brands: BrandRecord[] = [];
 
-export type BuyingGuideRecord = { id: string; title: string; excerpt: string; readTime: string; category: string };\nexport const buyingGuides: BuyingGuideRecord[] = [];
+export type BuyingGuideRecord = { id: string; title: string; excerpt: string; readTime: string; category: string };
+export const buyingGuides: BuyingGuideRecord[] = [];
 
-export type BlogPostRecord = { id: string; title: string; excerpt: string; date: string; category: string };\nexport const blogPosts: BlogPostRecord[] = [];
+export type BlogPostRecord = { id: string; title: string; excerpt: string; date: string; category: string };
+export const blogPosts: BlogPostRecord[] = [];
