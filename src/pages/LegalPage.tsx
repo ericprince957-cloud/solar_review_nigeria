@@ -7,10 +7,10 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
     title: 'Privacy Policy',
     content: (
       <div className="space-y-6 text-gray-700 leading-relaxed">
-        <p><strong>Last updated:</strong> June 1, 2026</p>
+        <p><strong>Last updated:</strong> December 21, 2026</p>
 
         <h2 className="text-xl font-bold text-gray-900">1. Introduction</h2>
-        <p>SolarNaija ("we," "our," or "us") operates the website solarnaija.com. This Privacy Policy explains how we collect, use, and protect your personal information when you visit our website.</p>
+        <p>SolarNaija ("we," "our," or "us") operates the website solar-review-nigeria.vercel.app. This Privacy Policy explains how we collect, use, and protect your personal information when you visit our website.</p>
 
         <h2 className="text-xl font-bold text-gray-900">2. Information We Collect</h2>
         <p>We currently collect the following information:</p>
@@ -33,7 +33,7 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
         <ul className="list-disc pl-6 space-y-1">
           <li><strong>Essential cookies:</strong> Required for the website to function properly (e.g., cookie consent preferences stored in localStorage)</li>
         </ul>
-        <p className="text-sm text-gray-500 mt-2"><em>Note: Analytics cookies and affiliate tracking cookies are not currently active. If enabled in the future, this policy will be updated accordingly. You can control cookies through your browser settings.</em></p>
+        <p className="text-sm text-gray-500 mt-2"><em>Note: Google Analytics cookies are used only after consent is accepted. Affiliate tracking will be disclosed when affiliate links are introduced. You can control cookies through your browser settings.</em></p>
 
         <h2 className="text-xl font-bold text-gray-900">5. Third-Party Services</h2>
         <p>We may use the following third-party services (some are not yet active):</p>
@@ -41,7 +41,7 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
           <li><strong>Contact forms:</strong> Web3Forms for contact form processing (when configured)</li>
           <li><strong>Affiliate links:</strong> Product links may direct to retailer sites (Jumia, Konga, manufacturer sites). These retailers may set their own cookies/tracking.</li>
         </ul>
-        <p className="text-sm text-gray-500 mt-2"><em>Note: Analytics services (Google Analytics, Plausible) and newsletter services are not currently active. If enabled in the future, this policy will be updated.</em></p>
+        <p className="text-sm text-gray-500 mt-2"><em>Note: Google Analytics is loaded only after a visitor accepts analytics cookies. If a visitor declines, the analytics script is not loaded.</em></p>
         <p>Each third-party service has its own privacy policy. We encourage you to review them.</p>
 
         <h2 className="text-xl font-bold text-gray-900">6. Data Retention</h2>
@@ -58,7 +58,7 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
         </ul>
 
         <h2 className="text-xl font-bold text-gray-900">8. Contact</h2>
-        <p>For privacy-related questions or requests, contact us at: <strong>privacy@solarnaija.com</strong></p>
+        <p>For privacy-related questions or requests, contact us at: <strong>hello@vectorcodes.com.ng</strong></p>
       </div>
     ),
   },
@@ -66,10 +66,10 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
     title: 'Terms of Service',
     content: (
       <div className="space-y-6 text-gray-700 leading-relaxed">
-        <p><strong>Last updated:</strong> June 1, 2026</p>
+        <p><strong>Last updated:</strong> December 21, 2026</p>
 
         <h2 className="text-xl font-bold text-gray-900">1. Acceptance of Terms</h2>
-        <p>By accessing and using solarnaija.com, you accept and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website.</p>
+        <p>By accessing and using solar-review-nigeria.vercel.app, you accept and agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our website.</p>
 
         <h2 className="text-xl font-bold text-gray-900">2. Content Disclaimer</h2>
         <p>All content on SolarNaija is provided for informational purposes only. Our reviews are based on published manufacturer specifications, verified buyer feedback, and consultation with solar professionals. While we strive for accuracy:</p>
@@ -102,7 +102,7 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
         <p>We reserve the right to modify these terms at any time. Changes will be posted on this page with an updated revision date.</p>
 
         <h2 className="text-xl font-bold text-gray-900">8. Contact</h2>
-        <p>For questions about these terms, contact us at: <strong>legal@solarnaija.com</strong></p>
+        <p>For questions about these terms, contact us at: <strong>hello@vectorcodes.com.ng</strong></p>
       </div>
     ),
   },
@@ -110,7 +110,7 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
     title: 'Affiliate Disclaimer',
     content: (
       <div className="space-y-6 text-gray-700 leading-relaxed">
-        <p><strong>Last updated:</strong> June 1, 2026</p>
+        <p><strong>Last updated:</strong> December 21, 2026</p>
 
         <div className="p-4 bg-solar-50 border border-solar-200 rounded-lg">
           <p className="font-semibold text-solar-800">In short: We earn commissions from some links on this site. This does NOT affect our ratings or recommendations. Here are the full details.</p>
@@ -162,7 +162,7 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
         <p>This revenue allows us to maintain the site, conduct research, and provide free information to Nigerian solar buyers.</p>
 
         <h2 className="text-xl font-bold text-gray-900">Questions?</h2>
-        <p>If you have questions about our affiliate relationships or how we make money, contact us at: <strong>hello@solarnaija.com</strong></p>
+        <p>If you have questions about our affiliate relationships or how we make money, contact us at: <strong>hello@vectorcodes.com.ng</strong></p>
       </div>
     ),
   },
@@ -170,7 +170,7 @@ const pages: Record<string, { title: string; content: JSX.Element }> = {
     title: 'Review Methodology',
     content: (
       <div className="space-y-6 text-gray-700 leading-relaxed">
-        <p><strong>Last updated:</strong> June 1, 2026</p>
+        <p><strong>Last updated:</strong> December 21, 2026</p>
 
         <div className="p-4 bg-blue-50 border border-blue-200 rounded-lg">
           <p className="font-semibold text-blue-800">Transparency matters. Here's exactly how we produce our reviews and what they are (and aren't) based on.</p>
